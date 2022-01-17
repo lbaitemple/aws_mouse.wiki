@@ -8,7 +8,7 @@ code
 ### Rules
 The rules for both the virtual tournament and physical tournament are identical. Teams will be provided AWS credits and/or a Waveshare JetBot to explore and successfully navigate a maze. A total of 4 runs is allowed for each team to accomplish all of the required tasks. The robot will start in the upper-left corner (Position 1 on the diagram below). Initial runs will be used to explore the maze creating a map of the environment. For proceeding runs 3 images will be placed randomly throughout the maze and return them to their corresponding corners. The images and their respective corners will be revealed in the near future.  
 
-![alt text](https://github.com/lbaitemple/aws_mouse/main/images/mouse_format.png?raw=true)
+![alt text](https://github.com/lbaitemple/aws_mouse/tree/main/images/maze_format.png)
 
 Teams are tasked with completing these set of requirements in as short amount of time as possible. Please see the Rewards section for a list of winning prizes!
 
