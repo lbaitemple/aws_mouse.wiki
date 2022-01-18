@@ -22,7 +22,7 @@ Rules and images will be released during engineers week on Sunday, February 20th
 
 #### Sign Up
 Please use the following link to sign up your team for the competition!
-https://forms.gle/TdFtBoURXrcTvFbu6
+[Sign-Up](https://forms.gle/TdFtBoURXrcTvFbu6)
 
 #### Questions / Concerns 
 You can submit any questions in the 'Issues' section of the accompanying Github: 
