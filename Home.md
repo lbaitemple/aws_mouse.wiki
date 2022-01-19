@@ -40,6 +40,6 @@ The 5 teams with shortest completion time will be awarded a Waveshare Jetbot wit
 Robomaker setup, Pytorch examples for image recognition
 
 ### Contacts
-Joseph Bruno | Temple Student Coordinator
-Li Bai | Temple Faculty Advisor 
+Joseph Bruno | \
+Li Bai | \
 Don Webster | 
