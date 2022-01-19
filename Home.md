@@ -10,23 +10,32 @@ The rules for both the virtual tournament and physical tournament are identical.
 </p>
 
 
-
-
 ### Schedule
-
-
-#### Virtual Competition
-Rules and images will be released during engineers week on Sunday, February 20th, at ~5pm. 
-<>
-
+February 1: Official competition sign-Up form will be released.
+February 18: Sign-up will be closed. 
+February 20: Detection images will be released to all participating teams.
+February 25: Coding Competition will take place. 
 
 #### Sign Up
-Please use the following link to sign up your team for the competition!
-[Sign-Up](https://forms.gle/TdFtBoURXrcTvFbu6)
+Please use the following link to sign up your team for the competition!\
+[Sign-Up Form](https://forms.gle/TdFtBoURXrcTvFbu6)
 
 #### Questions / Concerns 
-You can submit any questions in the 'Issues' section of the accompanying Github: 
+You can submit any questions in the 'Issues' section of the accompanying Github:\
 [Questions and Concerns](https://github.com/lbaitemple/aws_mouse/issues)
+
+### Sponsors 
+[IEEE Computer Society](https://www.computer.org/) \
+[IEEE Philadelphia Section](https://r2.ieee.org/philadelphia/)\
+[AWS Robomaker](https://aws.amazon.com/robomaker/)\
+[Temple University School of Engineering](https://engineering.temple.edu/)
+
+### Awards
+The 5 teams with shortest completion time will be awarded a Waveshare Jetbot with Lidar provided by AWS. 
+<p align="center">
+<img src="https://github.com/lbaitemple/aws_mouse/blob/main/images/waveshare_jetbot.jpg" width="400" height="400" />
+</p>
+
 
 #### Resources 
 Robomaker setup, Pytorch examples for image recognition
