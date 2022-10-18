@@ -37,7 +37,7 @@ The 5 teams with shortest completion time will be awarded a Waveshare Jetbot wit
 </p>
 
 ### Previously Organized Competition Video
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/OBxkNKMgz9g&t=1s/0.jpg)](https://www.youtube.com/watch?v=OBxkNKMgz9g&t=1s)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/OBxkNKMgz9g&t=1s/0.jpg)](https://www.youtube.com/watch?v=OBxkNKMgz9g&t=1s "MircoMousePromo") 
 
 
 ### Resources 
