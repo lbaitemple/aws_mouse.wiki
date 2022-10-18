@@ -37,7 +37,7 @@ The 5 teams with shortest completion time will be awarded a Waveshare Jetbot wit
 </p>
 
 ### Previously Organized Competition Video
-[![IMAGE ALT TEXT HERE](https://tuprd-my.sharepoint.com/personal/tun51191_temple_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Ftun51191%5Ftemple%5Fedu%2FDocuments%2FTemple%5Freseasrch%2FMicromouse%2FMicromouse%5Fthumbnail%2Epng&parent=%2Fpersonal%2Ftun51191%5Ftemple%5Fedu%2FDocuments%2FTemple%5Freseasrch%2FMicromouse)](https://www.youtube.com/watch?v=OBxkNKMgz9g&t=1s "MircoMousePromo") 
+[![IMAGE ALT TEXT HERE](https://tuprd-my.sharepoint.com/:i:/g/personal/tun51191_temple_edu/ETQWt1R4R7BOqzr7UgX9QAAByMzdIabnsn-k573iiCWL2A?e=eNQ07t)](https://www.youtube.com/watch?v=OBxkNKMgz9g&t=1s "MircoMousePromo") 
 
 
 ### Resources 
