@@ -36,10 +36,15 @@ The 5 teams with shortest completion time will be awarded a Waveshare Jetbot wit
     <img src="https://github.com/lbaitemple/aws_mouse/blob/main/images/waveshare_jetbot.jpg" width="400" height="400" />
 </p>
 
+### Previously Organized Competition Video
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/OBxkNKMgz9g&t=1s/0.jpg)](https://www.youtube.com/watch?v=OBxkNKMgz9g&t=1s)
+
+
 ### Resources 
 Robomaker setup, Pytorch examples for image recognition
 
 ### Contacts
 Joseph Bruno | \
+Anway Bose | \
 Li Bai | \
 Don Webster | 
